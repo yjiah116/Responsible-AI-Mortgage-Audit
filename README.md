@@ -8,7 +8,7 @@ George Washington University Graduated Fall 2026 Semester
 
 ## Why I chose this project
 
-I took DNSC 6330 — Responsible Machine Learning in Spring 2026 at George Washington University. After graduating that fall, I wanted to apply what I had learned to an independent research project.
+I took DNSC 6330 Responsible Machine Learning in Spring 2026 at George Washington University. After graduating that fall, I wanted to apply what I had learned to an independent research project.
 
 This study gave me a way to connect fairness and AI governance with my interest in technology risk and consulting. One model risk question guided the audit. If a model performs better overall, what else would I need to know before recommending it?
 
