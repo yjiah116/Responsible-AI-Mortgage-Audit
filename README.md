@@ -1,7 +1,8 @@
 # Responsible AI and Model Risk in U.S. Mortgage Lending
 
 **Yukari Jiah Teranishi** · Independent research project  
-Master of Science in Business Analytics · George Washington University · Fall 2026
+Master of Science in Business Analytics 
+George Washington University Graduated Fall 2026 Semester
 
 [Executive brief](Executive-Brief.pdf) · [Research paper](Research-Paper.pdf) · [Model risk audit](Model-Risk-Audit.pdf) · [Slides](Presentation.pdf) · [Offline dashboard](Dashboard.html)
 
