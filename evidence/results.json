@@ -1,0 +1,649 @@
+{
+  "scope": "2024 regional development evidence only",
+  "training_n": 120122,
+  "validation_n": 25740,
+  "positive": 23155,
+  "denied": 2585,
+  "fit_attempts": 339,
+  "H5": "untested",
+  "performance": [
+    {
+      "name": "A logistic",
+      "experiment": "E1",
+      "n": 25740,
+      "ap": 0.26455643,
+      "auc": 0.67160186,
+      "denial_share": 0.10042735,
+      "brier": 0.07892291,
+      "balanced": 0.64758864,
+      "fp": 1312,
+      "fn": 4568
+    },
+    {
+      "name": "A forest",
+      "experiment": "E1",
+      "n": 25740,
+      "ap": 0.28548548,
+      "auc": 0.6742861,
+      "denial_share": 0.10042735,
+      "brier": 0.07695234,
+      "balanced": 0.64758864,
+      "fp": 1312,
+      "fn": 4568
+    },
+    {
+      "name": "A boosted",
+      "experiment": "E1",
+      "n": 25740,
+      "ap": 0.28486873,
+      "auc": 0.67413844,
+      "denial_share": 0.10042735,
+      "brier": 0.07690623,
+      "balanced": 0.64758864,
+      "fp": 1312,
+      "fn": 4568
+    },
+    {
+      "name": "B logistic",
+      "experiment": "E2",
+      "n": 25740,
+      "ap": 0.53338291,
+      "auc": 0.78406982,
+      "denial_share": 0.10042735,
+      "brier": 0.0638564,
+      "balanced": 0.7447755,
+      "fp": 1047,
+      "fn": 2441
+    },
+    {
+      "name": "B forest",
+      "experiment": "E2",
+      "n": 25740,
+      "ap": 0.60445591,
+      "auc": 0.82634799,
+      "denial_share": 0.10042735,
+      "brier": 0.05829144,
+      "balanced": 0.76754756,
+      "fp": 990,
+      "fn": 1897
+    },
+    {
+      "name": "B boosted",
+      "experiment": "E2",
+      "n": 25740,
+      "ap": 0.60525832,
+      "auc": 0.82531909,
+      "denial_share": 0.10042735,
+      "brier": 0.05736168,
+      "balanced": 0.76517502,
+      "fp": 993,
+      "fn": 1980
+    },
+    {
+      "name": "No LTV",
+      "experiment": "E3",
+      "n": 25740,
+      "ap": 0.52825107,
+      "auc": 0.77585201,
+      "denial_share": 0.10042735,
+      "brier": 0.06451311,
+      "balanced": 0.74093918,
+      "fp": 1102,
+      "fn": 2126
+    },
+    {
+      "name": "Status only",
+      "experiment": "E3",
+      "n": 25740,
+      "ap": 0.54004575,
+      "auc": 0.78402479,
+      "denial_share": 0.10042735,
+      "brier": 0.06316681,
+      "balanced": 0.74467488,
+      "fp": 1055,
+      "fn": 2374
+    },
+    {
+      "name": "Value + status",
+      "experiment": "E3",
+      "n": 25740,
+      "ap": 0.54968362,
+      "auc": 0.79205294,
+      "denial_share": 0.10042735,
+      "brier": 0.06267752,
+      "balanced": 0.74734513,
+      "fp": 1000,
+      "fn": 2743
+    },
+    {
+      "name": "Action 1/3 A logistic",
+      "experiment": "E4",
+      "n": 25132,
+      "ap": 0.27700481,
+      "auc": 0.67298988,
+      "denial_share": 0.10285692,
+      "brier": 0.07971803,
+      "balanced": 0.64847688,
+      "fp": 1312,
+      "fn": 4408
+    },
+    {
+      "name": "Action 1/3 A forest",
+      "experiment": "E4",
+      "n": 25132,
+      "ap": 0.30069185,
+      "auc": 0.67582505,
+      "denial_share": 0.10285692,
+      "brier": 0.19398737,
+      "balanced": 0.64847688,
+      "fp": 1312,
+      "fn": 4408
+    },
+    {
+      "name": "Action 1/3 A boosted",
+      "experiment": "E4",
+      "n": 25132,
+      "ap": 0.29977392,
+      "auc": 0.67565574,
+      "denial_share": 0.10285692,
+      "brier": 0.0774055,
+      "balanced": 0.64847688,
+      "fp": 1312,
+      "fn": 4408
+    },
+    {
+      "name": "Action 1/3 B logistic",
+      "experiment": "E4",
+      "n": 25132,
+      "ap": 0.54467669,
+      "auc": 0.7856942,
+      "denial_share": 0.10285692,
+      "brier": 0.06426885,
+      "balanced": 0.74637374,
+      "fp": 1044,
+      "fn": 2331
+    },
+    {
+      "name": "Action 1/3 B forest",
+      "experiment": "E4",
+      "n": 25132,
+      "ap": 0.61825159,
+      "auc": 0.82863347,
+      "denial_share": 0.10285692,
+      "brier": 0.05819317,
+      "balanced": 0.77232082,
+      "fp": 947,
+      "fn": 2007
+    },
+    {
+      "name": "Action 1/3 B boosted",
+      "experiment": "E4",
+      "n": 25132,
+      "ap": 0.61811523,
+      "auc": 0.82624655,
+      "denial_share": 0.10285692,
+      "brier": 0.05732258,
+      "balanced": 0.76516542,
+      "fp": 905,
+      "fn": 2696
+    },
+    {
+      "name": "Conventional A logistic",
+      "experiment": "E5",
+      "n": 16419,
+      "ap": 0.32539571,
+      "auc": 0.68353412,
+      "denial_share": 0.10317315,
+      "brier": 0.07226343,
+      "balanced": 0.68256283,
+      "fp": 1029,
+      "fn": 404
+    },
+    {
+      "name": "Conventional A forest",
+      "experiment": "E5",
+      "n": 16419,
+      "ap": 0.32660903,
+      "auc": 0.68362612,
+      "denial_share": 0.10317315,
+      "brier": 0.07223561,
+      "balanced": 0.68256283,
+      "fp": 1029,
+      "fn": 404
+    },
+    {
+      "name": "Conventional A boosted",
+      "experiment": "E5",
+      "n": 16419,
+      "ap": 0.32660903,
+      "auc": 0.68362612,
+      "denial_share": 0.10317315,
+      "brier": 0.0721748,
+      "balanced": 0.68256283,
+      "fp": 1029,
+      "fn": 404
+    }
+  ],
+  "mitigations": [
+    {
+      "code": "M1",
+      "method": "Remove construction",
+      "n": 25740,
+      "ap": 0.6014947,
+      "auc": 0.82468801,
+      "denial_share": 0.10042735,
+      "brier": 0.05868166,
+      "balanced": 0.76746441,
+      "fp": 970,
+      "fn": 2080,
+      "benefit": "pass",
+      "decision": "Rejected",
+      "main_max_pp": 3.05,
+      "joint_max_pp": 4.18
+    },
+    {
+      "code": "M2",
+      "method": "Remove DTI",
+      "n": 25740,
+      "ap": 0.47534348,
+      "auc": 0.7771012,
+      "denial_share": 0.10042735,
+      "brier": 0.06916587,
+      "balanced": 0.71568753,
+      "fp": 1116,
+      "fn": 3170,
+      "benefit": "pass",
+      "decision": "Rejected",
+      "main_max_pp": 4.01,
+      "joint_max_pp": 3.15
+    },
+    {
+      "code": "M3",
+      "method": "Limit forest depth",
+      "n": 25740,
+      "ap": 0.57250345,
+      "auc": 0.81409262,
+      "denial_share": 0.10042735,
+      "brier": 0.06122685,
+      "balanced": 0.75825634,
+      "fp": 1054,
+      "fn": 1754,
+      "benefit": "pass",
+      "decision": "Rejected",
+      "main_max_pp": 2.59,
+      "joint_max_pp": 3.82
+    },
+    {
+      "code": "M4",
+      "method": "Reweight training folds",
+      "n": 25740,
+      "ap": 0.60376411,
+      "auc": 0.82501055,
+      "denial_share": 0.10042735,
+      "brier": 0.05821979,
+      "balanced": 0.76816413,
+      "fp": 956,
+      "fn": 2173,
+      "benefit": "fail",
+      "decision": "Rejected",
+      "main_max_pp": 3.07,
+      "joint_max_pp": 4.69
+    },
+    {
+      "code": "M5",
+      "method": "Group-neutral rule",
+      "n": 25740,
+      "ap": 0.60445591,
+      "auc": 0.82634799,
+      "denial_share": 0.10042735,
+      "brier": 0.05829144,
+      "balanced": 0.76679317,
+      "fp": 1015,
+      "fn": 1708,
+      "benefit": "pass",
+      "decision": "Rejected",
+      "main_max_pp": 3.71,
+      "joint_max_pp": 6.21
+    }
+  ],
+  "home": {
+    "n": 1139,
+    "historical_positive": 460,
+    "positive_decisions_A": 0,
+    "positive_decisions_B": 0,
+    "B_auc": 0.856,
+    "lenders": 123,
+    "effective_by_volume": 4.14,
+    "largest_share": 0.4653,
+    "sensitivity": "All remaining segment classifications stayed negative when the largest contributor was excluded. Fixed scores."
+  },
+  "cutoff_ties_A": 15350,
+  "contrasts": [
+    {
+      "group": "Black vs White",
+      "measure": "selection",
+      "gap": -0.22190555,
+      "lo": -0.25759527,
+      "hi": -0.18578312,
+      "group_base": 4385,
+      "ref_base": 13967,
+      "review": false
+    },
+    {
+      "group": "Black vs White",
+      "measure": "fpr",
+      "gap": -0.06910581,
+      "lo": -0.20046131,
+      "hi": 0.00942195,
+      "group_base": 724,
+      "ref_base": 1104,
+      "review": false
+    },
+    {
+      "group": "Black vs White",
+      "measure": "fnr",
+      "gap": 0.21793157,
+      "lo": 0.18188645,
+      "hi": 0.25259176,
+      "group_base": 3661,
+      "ref_base": 12863,
+      "review": false
+    },
+    {
+      "group": "Asian vs White",
+      "measure": "selection",
+      "gap": 0.10374759,
+      "lo": 0.06765308,
+      "hi": 0.15044115,
+      "group_base": 2278,
+      "ref_base": 13967,
+      "review": false
+    },
+    {
+      "group": "Asian vs White",
+      "measure": "fpr",
+      "gap": 0.3605373,
+      "lo": 0.16198475,
+      "hi": 0.51751631,
+      "group_base": 211,
+      "ref_base": 1104,
+      "review": false
+    },
+    {
+      "group": "Asian vs White",
+      "measure": "fnr",
+      "gap": -0.08249909,
+      "lo": -0.10786663,
+      "hi": -0.05755329,
+      "group_base": 2067,
+      "ref_base": 12863,
+      "review": false
+    },
+    {
+      "group": "Female vs Male",
+      "measure": "selection",
+      "gap": -0.08892945,
+      "lo": -0.11737909,
+      "hi": -0.06190673,
+      "group_base": 6379,
+      "ref_base": 8518,
+      "review": false
+    },
+    {
+      "group": "Female vs Male",
+      "measure": "fpr",
+      "gap": -0.14061429,
+      "lo": -0.18480319,
+      "hi": -0.07160084,
+      "group_base": 827,
+      "ref_base": 868,
+      "review": false
+    },
+    {
+      "group": "Female vs Male",
+      "measure": "fnr",
+      "gap": 0.07385291,
+      "lo": 0.05299026,
+      "hi": 0.09685664,
+      "group_base": 5552,
+      "ref_base": 7650,
+      "review": false
+    },
+    {
+      "group": "Hispanic vs non-Hispanic",
+      "measure": "selection",
+      "gap": -0.0896531,
+      "lo": -0.126683,
+      "hi": -0.04840045,
+      "group_base": 2442,
+      "ref_base": 18845,
+      "review": false
+    },
+    {
+      "group": "Hispanic vs non-Hispanic",
+      "measure": "fpr",
+      "gap": -0.03324503,
+      "lo": -0.12401996,
+      "hi": 0.0442682,
+      "group_base": 302,
+      "ref_base": 1800,
+      "review": false
+    },
+    {
+      "group": "Hispanic vs non-Hispanic",
+      "measure": "fnr",
+      "gap": 0.08840521,
+      "lo": 0.04695181,
+      "hi": 0.12692702,
+      "group_base": 2140,
+      "ref_base": 17045,
+      "review": false
+    },
+    {
+      "group": "Under 25 vs 25–34",
+      "measure": "selection",
+      "gap": -0.09565447,
+      "lo": -0.14019391,
+      "hi": -0.0537359,
+      "group_base": 1390,
+      "ref_base": 8190,
+      "review": false
+    },
+    {
+      "group": "Under 25 vs 25–34",
+      "measure": "fpr",
+      "gap": -0.13858213,
+      "lo": -0.22203998,
+      "hi": -0.04438333,
+      "group_base": 179,
+      "ref_base": 645,
+      "review": true
+    },
+    {
+      "group": "Under 25 vs 25–34",
+      "measure": "fnr",
+      "gap": 0.07171723,
+      "lo": 0.04026781,
+      "hi": 0.10560333,
+      "group_base": 1211,
+      "ref_base": 7545,
+      "review": false
+    },
+    {
+      "group": "Black female vs White male",
+      "measure": "selection",
+      "gap": -0.28089484,
+      "lo": -0.32716122,
+      "hi": -0.2301386,
+      "group_base": 1874,
+      "ref_base": 4832,
+      "review": false
+    },
+    {
+      "group": "Black female vs White male",
+      "measure": "fpr",
+      "gap": -0.22324283,
+      "lo": -0.3059921,
+      "hi": -0.13703135,
+      "group_base": 334,
+      "ref_base": 412,
+      "review": false
+    },
+    {
+      "group": "Black female vs White male",
+      "measure": "fnr",
+      "gap": 0.26616031,
+      "lo": 0.21234131,
+      "hi": 0.31747025,
+      "group_base": 1540,
+      "ref_base": 4420,
+      "review": false
+    }
+  ],
+  "B_black_white": [
+    {
+      "measure": "selection",
+      "gap": -0.04916303,
+      "lo": -0.06433973,
+      "hi": -0.03312546
+    },
+    {
+      "measure": "fpr",
+      "gap": 0.08017055,
+      "lo": 0.01432784,
+      "hi": 0.12531068
+    },
+    {
+      "measure": "fnr",
+      "gap": 0.01523772,
+      "lo": -0.00020495,
+      "hi": 0.03149005
+    }
+  ],
+  "A_selection_ratio": 0.72356807,
+  "lender": {
+    "A logistic": {
+      "within_auc": 0.58155759,
+      "low": 0.56261233,
+      "high": 0.60064481
+    },
+    "B forest": {
+      "within_auc": 0.80075054,
+      "low": 0.77130116,
+      "high": 0.83145023
+    }
+  },
+  "within_pair_share": 0.01166636,
+  "synthetic": [
+    {
+      "scenario": "DTI minus 1 pp",
+      "n": 10757,
+      "changed": 62,
+      "share": 0.00576369
+    },
+    {
+      "scenario": "DTI plus 1 pp",
+      "n": 10757,
+      "changed": 64,
+      "share": 0.00594961
+    },
+    {
+      "scenario": "LTV absent",
+      "n": 22960,
+      "changed": 1133,
+      "share": 0.04934669
+    },
+    {
+      "scenario": "Value and LTV absent",
+      "n": 22943,
+      "changed": 8743,
+      "share": 0.38107484
+    },
+    {
+      "scenario": "DTI absent",
+      "n": 19179,
+      "changed": 17573,
+      "share": 0.91626258
+    }
+  ],
+  "DTI": {
+    "attribution_share": 0.38464396,
+    "global_ap_loss": 0.35120054,
+    "within_ap_loss": 0.27996215
+  },
+  "common_action13_B_forest_ap": 0.61812,
+  "common_action13_difference": {
+    "estimate": 0.00013,
+    "low": -0.00103,
+    "high": 0.00139
+  },
+  "simulation": [
+    {
+      "shared": 60,
+      "unique_per_year": 20,
+      "coverage": 0.941
+    },
+    {
+      "shared": 80,
+      "unique_per_year": 0,
+      "coverage": 0.941
+    },
+    {
+      "shared": 0,
+      "unique_per_year": 80,
+      "coverage": 0.939
+    },
+    {
+      "shared": 4,
+      "unique_per_year": 2,
+      "coverage": 0.774
+    }
+  ],
+  "majority": {
+    "derivation": "Historical training majority and validation counts. No new fit.",
+    "class": "historical positive",
+    "accuracy": 0.89957265,
+    "denial_recall": 0,
+    "balanced": 0.5,
+    "denial_ap": 0.10042735
+  },
+  "grouped_selection": [
+    {
+      "role": "A",
+      "logistic": 0.26410686,
+      "forest": 0.28004659,
+      "boosted": 0.27995994,
+      "leader_se": 0.09245481,
+      "floor": 0.18759179,
+      "preference": "logistic_regression"
+    },
+    {
+      "role": "B",
+      "logistic": 0.53363826,
+      "forest": 0.5920928,
+      "boosted": 0.59347933,
+      "leader_se": 0.05477363,
+      "floor": 0.5387057,
+      "preference": "random_forest"
+    }
+  ],
+  "calibration_A": [
+    {
+      "measure": "bias",
+      "Black": 0.0587,
+      "White": -0.0237,
+      "gap": 0.0824,
+      "lo": 0.0592,
+      "hi": 0.1065
+    },
+    {
+      "measure": "brier",
+      "Black": 0.12625,
+      "White": 0.06259,
+      "gap": 0.06366,
+      "lo": 0.04559,
+      "hi": 0.08328
+    }
+  ],
+  "M4_design": "Within each of five training folds and independently on full training, unsupported categories were excluded locally before weighting. No exclusion-matched unweighted control. Evaluation was unweighted."
+}

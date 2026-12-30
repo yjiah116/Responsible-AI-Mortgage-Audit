@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1080 570" font-family="Arial, sans-serif">
+  <title id="title">How the research evidence was prepared</title>
+  <desc id="desc">Training and validation used isolated 2024 development records. The portfolio contains a selection of aggregate results. Individual records, fitted models and both restricted evaluations remain outside the portfolio.</desc>
+  <rect width="1080" height="570" fill="#f6f7f2"/>
+  <rect x="0" width="1080" height="80" fill="#12363D"/>
+  <text x="38" y="50" fill="white" font-family="Georgia,serif" font-size="31">From mortgage applications to reported results</text>
+  <path d="M632 99V462" stroke="#6d8a87" stroke-width="2" stroke-dasharray="7 6"/>
+  <g fill="#00685f" font-size="16" font-weight="bold" letter-spacing="1.3"><text x="38" y="125">HISTORICAL RESEARCH  /  RESTRICTED</text><text x="671" y="125">PORTFOLIO  /  AGGREGATES ONLY</text></g>
+  <g fill="#e3ede9"><rect x="38" y="155" width="243" height="148"/><rect x="341" y="155" width="255" height="148"/><rect x="341" y="350" width="255" height="100"/><rect x="671" y="350" width="370" height="100"/></g>
+  <rect x="671" y="155" width="370" height="148" fill="#12363D"/>
+  <path d="M281 228h53l-11 -8m11 8l-11 8M470 303v41l-8 -11m8 11l8 -11M596 400h68l-11 -8m11 8l-11 8M856 350v-41l-8 11m8 -11l8 11" stroke="#00685f" stroke-width="3" fill="none"/>
+  <g fill="#12363D" font-size="19" font-weight="bold">
+    <text x="56" y="187">Isolated 2024 inputs</text><text x="360" y="187">Research questions</text>
+    <text x="360" y="381">Internal checks</text><text x="691" y="381">Aggregate evidence</text><text x="691" y="187" fill="white">Offline portfolio</text>
+  </g>
+  <g fill="#24464b" font-size="17">
+    <text x="56" y="223">120,122 training</text><text x="56" y="251">25,740 validation</text><text x="56" y="279">Separate audit fields</text>
+    <text x="360" y="223">Model comparisons</text><text x="360" y="251">Error and stress tests</text><text x="360" y="279">Mitigation decisions</text>
+    <text x="360" y="410">Sample sizes and privacy</text><text x="360" y="432">Source file checksums</text>
+    <text x="691" y="410">Selected metrics and intervals</text><text x="691" y="432">Evidence map and file checksums</text>
+    <g fill="white"><text x="691" y="223">Paper, audit and executive brief</text><text x="691" y="251">Interactive dashboard and slides</text><text x="691" y="279">Documentation and verification</text></g>
+    <text x="38" y="377">Private records, models</text><text x="38" y="403">and workpapers stay</text><text x="38" y="429">outside this package.</text>
+  </g>
+  <rect x="38" y="486" width="1003" height="55" fill="#f2e3d9"/>
+  <text x="55" y="520" fill="#85361e" font-size="18" font-weight="bold">2024 test and 2025 temporal holdout remain restricted. Later-year performance (H5) is untested.</text>
+</svg>
